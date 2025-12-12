@@ -1,0 +1,28 @@
+{
+  "clangd.arguments": [
+    "--enable-config",
+    "--background-index",
+    "--clang-tidy",
+    "--completion-style=detailed",
+    "--header-insertion=never"
+  ],
+  "python.pythonPath": "python",
+  "python.analysis.autoImportCompletions": true,
+  "tsserver.enable": true,
+  "tsserver.formatOnType": true,
+  "coc.preferences.formatOnSaveFiletypes": [
+    "c",
+    "cpp",
+    "python",
+    "javascript",
+    "typescript",
+    "json",
+    "html",
+    "css"
+  ],
+  "suggest.enablePreview": true,
+  "suggest.noselect": false,
+  "diagnostic.enable": true,
+  "diagnostic.checkCurrentLine": true
+}
+
